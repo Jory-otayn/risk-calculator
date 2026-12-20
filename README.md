@@ -20,5 +20,6 @@ A Python program that evaluates risks based on likelihood and impact.
 | 1-4 | Low |
 
 ## How to run
-
+```bash
 python risk_calculator.py
+```
